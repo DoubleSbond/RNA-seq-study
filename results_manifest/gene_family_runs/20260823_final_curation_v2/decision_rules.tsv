@@ -1,0 +1,8 @@
+Tier	Action	Definition
+T1_core_canonical	Retain in canonical family set	Family-defining architecture plus concordant sequence/homology; no major functional conflict
+T2_valid_partial	Retain with incomplete flag	Correct family evidence but partial protein/gene model
+T2_valid_nontransporter	Retain in working family, exclude from transporter/detox count	Legitimate ABCF soluble ATPase
+T3_special_origin	Hold outside host canonical set	Baculovirus EGT-like UGT; test contamination/HGT
+EX_alternative_family	Exclude	Alternative protein family explains the hit
+EX_conflicting_fusion	Exclude	Conflicting multidomain/transposase-derived architecture
+EX_insufficient_fragment	Exclude from gene-level family	Short isolated domain fragment; may represent assembly debris

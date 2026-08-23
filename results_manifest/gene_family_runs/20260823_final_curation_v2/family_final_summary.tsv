@@ -1,0 +1,6 @@
+Family	Broad	T1_Core	T2_Partial	T2_Nontransporter	T3_Special	Excluded	FinalWorkingSet	CanonicalDetoxSet
+CarE	20	20	0	0	0	0	20	20
+GST	20	10	2	0	0	8	12	12
+UGT	36	13	7	0	3	13	20	20
+SULT	11	6	2	0	0	3	8	8
+ABC	49	30	4	1	0	14	35	34
