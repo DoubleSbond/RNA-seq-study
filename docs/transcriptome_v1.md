@@ -6,15 +6,17 @@ This is the reference workflow for the dandelion versus mulberry comparison in *
 
 ## 1. Libraries and read provenance
 
-The design comprises three paired-end larval midgut libraries per diet. Keep each library separate for quantification. Check the experimental record for pooling, biological independence and batch allocation before interpreting the diet coefficient. The fitted design contains only diet.
+The sequencing report specifies TruSeq Stranded mRNA libraries and paired-end sequencing on an Illumina NovaSeq X at 2 × 151 nt. The design comprises three paired-end larval midgut libraries per diet. Keep each library separate for quantification. Check the experimental record for pooling, biological independence and batch allocation before interpreting the diet coefficient. The fitted design contains only diet.
 
 | Operation | Input | Checks and reporting |
 | --- | --- | --- |
 | Read QC | Raw and trimmed mate pairs | Check pair counts, mate IDs, sequence and quality lengths, and decoded gzip payloads against the current raw files. Report Q30 and GC from fastp 0.23.4 reports. Pool counts before calculating pooled percentages. |
 | Joint assembly | Trimmed mates from both diets | Assemble with Trinity 2.15.1. Retain the complete final FASTA, including records below 200 nt, and the gene-to-transcript map. Compute lengths, GC and N50 on all transcripts. |
-| Sample quantification | Raw mates for each library | Use the separate Salmon 1.10.2 quantifications against the common transcriptome. Divide mapped fragments by Salmon-processed fragments. Check target names, lengths and index hashes for every library. |
+| Sample quantification | Raw mates for each library | Use the separate Salmon 1.10.2 quantifications against the common transcriptome. The saved commands specify automatic library type detection (`libType A`). Divide mapped fragments by Salmon-processed fragments. Check target names, lengths and index hashes for every library. |
 
-The assembly and quantification branches use different read inputs. Report trimming retention and Salmon mapping independently. The historical Salmon filenames and processed counts support the input classification. The historical paths were unavailable during audit. Checksums document current copies, with delivery-time identity unresolved.
+The assembly and quantification branches use different read inputs. Report trimming retention and Salmon mapping independently. The historical Salmon filenames and processed counts support the input classification. The historical paths were unavailable during audit. The delivery report counts R1 and R2 separately. Match by sample ID, divide total reads by two for paired fragments and check that total bases equal 151 times the number of individual reads. Compare raw GC and Q30 at the precision reported by the provider. Report the provider Q20 separately.
+
+For file-level verification use the original compressed mate files. Compare each byte count and MD5 with the provider list and each SHA-256 with the pinned input manifest. Record the result separately from the summary comparison. A match on present-day files does not establish the identity of unavailable historical input paths. Keep delivery links and per-file digests private.
 
 ## 2. Assembly completeness and units
 
