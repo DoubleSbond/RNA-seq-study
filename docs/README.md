@@ -4,6 +4,7 @@ Use this directory for human-readable records of the CYP family study workflow.
 
 Key files:
 
+- [Transcriptome methods v1.0](transcriptome_v1.md) defines the manuscript gene-group analysis and figure conventions.
 - `workflow.md`: reconstructed step-by-step analysis workflow.
 - `gene_family_method_blueprint.md`: portable RNA-seq-to-gene-family study template derived from the CYP workflow.
 - `archive_status.md`: current public archive state and remaining gaps.

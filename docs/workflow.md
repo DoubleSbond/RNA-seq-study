@@ -1,5 +1,7 @@
 # CYP Family Study Workflow
 
+> For new manuscript figures, use the [v1.0 gene-group methods](transcriptome_v1.md). The historical CYP screens below document candidate selection.
+
 This document is the working reconstruction of the CYP family study workflow. It separates confirmed project logic from items that still require recovery from original HPC files and command histories.
 
 This document is intentionally CYP-specific. For a portable version that converts the same route into a reusable CarE/GST/other gene-family study plan, see `docs/gene_family_method_blueprint.md`.
